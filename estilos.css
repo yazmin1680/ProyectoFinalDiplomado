@@ -1,0 +1,121 @@
+.myNavbar{
+/* From https://css.glass */
+background: rgba(255, 233, 186, 0.05);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(2.4px);
+-webkit-backdrop-filter: blur(2.4px);
+border: 1px solid rgba(255, 233, 186, 0.3);
+}
+
+.MyNavbarButton{
+    background-color: beige;
+    border: none;
+    border-radius: 40px;
+    padding: 10px;
+    color: black;
+}
+
+.MyNavbarButton:hover{
+    background-color: antiquewhite;
+}
+
+.h1titulos{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center
+}
+
+.h2SubtCentrados{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+}
+
+.h2Subtitulos{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.Baccesorio{
+    background-color: beige;
+    border: none;
+    border-radius: 40px;
+    padding: 10px;
+    color: black;
+}
+
+.card-title{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.card-text{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(136, 91, 32);
+}
+
+.Parrafos{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(116, 75, 22);
+}
+
+.btnbtn-primary{
+    background-color: rgb(201, 147, 77);
+    border: none;
+    border-radius: 20px;
+    padding: 10px;
+    color: rgb(255, 255, 255);
+}
+
+.card{
+    background: rgba(255, 233, 186, 0.199) !important; 
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1) !important;
+    backdrop-filter: blur(2.4px) !important;
+    -webkit-backdrop-filter: blur(2.4px) !important;
+    border: none !important;
+    margin-top: 15px;
+}
+
+.Myfooter{
+    background: rgba(255, 233, 186, 0.308);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(2.4px);
+    -webkit-backdrop-filter: blur(2.4px);
+    border: 1px solid rgba(255, 233, 186, 0.3);
+}
+
+.alink{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(116, 75, 22);
+}
+
+.h2Sub{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+}
+
+#formulario-registro {
+    background: rgba(255, 233, 186, 0.199);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(2.4px);
+    -webkit-backdrop-filter: blur(2.4px);
+    border: none;
+    margin-top: 15px;
+}
+
+#formulario-registro .form-label {
+    font-weight: bold;
+    color: rgb(116, 75, 22);
+}
+
+#formulario-registro .btn {
+    background-color: rgb(201, 147, 77);
+    border: none;
+    color: white;
+}
+
+#formulario-registro .btn:hover {
+    background-color: rgb(170, 120, 60);
+}
+
+#lista-registros {
+    display: none;
+}
